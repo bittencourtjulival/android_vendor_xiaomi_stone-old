@@ -1,5 +1,6 @@
 libqti-perfd-client.so
 libadsprpc.so
+libC2D2.so
 libcdsprpc.so
 libsdsprpc.so
 libfastcvopt.so
